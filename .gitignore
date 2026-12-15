@@ -1,0 +1,27 @@
+# Raw recordings stay local; exports are made from them
+raw/
+
+# Local project notes
+CLAUDE.md
+.claude/
+
+# Never publish course source, shaders or binaries
+*.c
+*.cpp
+*.h
+*.hpp
+*.js
+*.html
+*.vert
+*.frag
+*.comp
+*.glsl
+*.spv
+*.rgen
+*.rchit
+*.rmiss
+*.exe
+*.dll
+*.so
+*.o
+*.zip

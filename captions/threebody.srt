@@ -1,0 +1,19 @@
+1
+00:00:00,200 --> 00:00:01,400
+Three equal masses
+
+2
+00:00:01,500 --> 00:00:04,600
+Figure-eight orbit under gravity alone
+
+3
+00:00:04,700 --> 00:00:07,850
+Energy error stays below 2 × 10⁻⁷
+
+4
+00:00:07,960 --> 00:00:09,500
+Thruster kicks body 3 off course
+
+5
+00:00:09,580 --> 00:00:12,500
+Bodies 1 and 3 collide
