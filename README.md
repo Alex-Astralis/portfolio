@@ -41,8 +41,7 @@ An interactive 3D simulation of three masses pulling on each other through gravi
 
 ## Real-time OpenGL renderer
 
-<!-- MEDIA: replace with media/opengl/hero.gif -->
-> 🎬 **[Placeholder: hero GIF, reflective teapot with orbiting spheres]**
+![A reflective teapot mirrors spheres orbiting around it in an outdoor scene lit by an HDR sky](media/opengl/hero.gif)
 
 A multi-pass renderer that lights an outdoor scene from a high dynamic range (HDR) photo of a real sky. A teapot at the center reflects its moving surroundings, and the reflections include lighting and shadows. Every frame takes four passes: one for shadows, two for reflections and one for the final image.
 
@@ -59,8 +58,7 @@ A multi-pass renderer that lights an outdoor scene from a high dynamic range (HD
 
 **Course:** CS-541 Advanced Computer Graphics, Dr. Gary Herron, DigiPen Institute of Technology. The course supplied the starter framework (window, base scene and geometry, shader and render-target helper classes), textures, and HDR skies with precomputed irradiance maps.
 
-<!-- MEDIA: add link to media/opengl/demo.mp4 -->
-🎬 **[Placeholder: full video]**
+🎬 **[Full video](media/opengl/demo.mp4)**
 
 ---
 
