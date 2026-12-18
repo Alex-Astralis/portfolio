@@ -41,7 +41,7 @@ An interactive 3D simulation of three masses pulling on each other through gravi
 
 ## Real-time OpenGL renderer
 
-![A reflective teapot mirrors spheres orbiting around it in an outdoor scene lit by an HDR sky](media/opengl/hero.gif)
+![A reflective teapot on a wooden box casts a shadow across a stone floor in an outdoor scene lit by an HDR sky](media/opengl/hero.gif)
 
 A multi-pass renderer that lights an outdoor scene from a high dynamic range (HDR) photo of a real sky. A teapot at the center reflects its moving surroundings, and the reflections include lighting and shadows. Every frame takes four passes: one for shadows, two for reflections and one for the final image.
 
