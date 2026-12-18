@@ -43,7 +43,7 @@ An interactive 3D simulation of three masses pulling on each other through gravi
 
 ![A reflective teapot on a wooden box casts a shadow across a stone floor in an outdoor scene lit by an HDR sky](media/opengl/hero.gif)
 
-A multi-pass renderer that lights an outdoor scene from a high dynamic range (HDR) photo of a real sky. A teapot at the center reflects its moving surroundings, and the reflections include lighting and shadows. Every frame takes four passes: one for shadows, two for reflections and one for the final image.
+A multi-pass renderer that lights an outdoor scene from a high dynamic range (HDR) photo of a real sky. A reflective teapot sits at the center of the scene, and a shadow-mapped light casts real-time shadows across the floor and terrain. Every frame takes four passes: one for shadows, two for reflections and one for the final image.
 
 **What I implemented**
 - **Shadows:** shadow mapping with a 2048 × 2048 floating-point depth map
