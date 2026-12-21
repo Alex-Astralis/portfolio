@@ -95,7 +95,7 @@ A multi-pass renderer that lights an outdoor scene from a high dynamic range (HD
 ## 2D game engine in C++
 
 <!-- MEDIA: replace with media/engine/hero.gif -->
-> 🎬 **[Placeholder: hero GIF, Omega arena gameplay]**
+<!-- MEDIA placeholder: hero GIF, Omega arena gameplay -->
 
 A component-based 2D engine built over a semester, ending in two playable games. The more advanced one, Omega, is an arena shooter where ships, shots and asteroids bounce off the walls. It builds on the first, an Asteroids-style shooter with growing waves, scoring and screen wrap.
 
@@ -112,7 +112,7 @@ A component-based 2D engine built over a semester, ending in two playable games.
 **Course:** CS-529 Fundamentals of Game Development, Mark Seminatore, DigiPen Institute of Technology. The course supplied the graphics library, class interfaces with step-by-step implementation notes, some starter code, and art and data files.
 
 <!-- MEDIA: add link to media/engine/demo.mp4 -->
-🎬 **[Placeholder: full video]**
+<!-- MEDIA placeholder: full video -->
 
 ---
 
