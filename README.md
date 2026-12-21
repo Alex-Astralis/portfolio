@@ -6,10 +6,40 @@ This page shows what I've built, in video and plain descriptions. There is nothi
 
 **Projects**
 
-<!-- slot: project 1 -->
+- [Real-time ray tracing in Vulkan](#real-time-ray-tracing-in-vulkan): path tracing, temporal accumulation and denoising on the GPU
 - [Three-body problem](#three-body-problem): interactive 3D gravity simulation
 - [Real-time OpenGL renderer](#real-time-opengl-renderer): shadows, reflections and image-based lighting
 - [2D game engine in C++](#2d-game-engine-in-c): from an empty game loop to two playable games, Omega and Asteroids
+
+---
+
+## Real-time ray tracing in Vulkan
+
+![The San Miguel courtyard scene rendered in real time with a GPU path tracer](media/rtrt/hero.gif)
+
+A real-time path tracer built on Vulkan's hardware ray tracing pipeline. Each frame traces light paths through the scene on the GPU, then reuses earlier frames and filters out noise to produce a clean image. The demo renders the San Miguel scene at over 100 FPS on an RTX 4080 SUPER.
+
+**What I implemented**
+- **Monte Carlo path tracing:** light paths that bounce through the scene, averaging random samples to estimate indirect lighting
+- **Explicit light connection:** a direct ray toward a light at each bounce, so lit areas converge much faster
+- **Temporal history accumulation with reprojection:** each pixel is matched to where it was last frame, so samples keep adding up while the camera moves
+- **À-Trous wavelet denoiser:** a multi-pass edge-aware filter that smooths noise while keeping geometry and texture edges sharp
+
+<!-- TODO: challenge paragraph, to be supplied by Alejandro -->
+
+**Built with:** C++, Vulkan (ray tracing pipeline), GLSL
+
+**Course:** CS-599 Vulkan and Real Time Ray Tracing, Dr. Gary Herron, DigiPen Institute of Technology. The course supplied the rtrtFramework starter framework.
+
+**Scene:** San Miguel, modelled by and copyright Guillermo M. Leal Llaguno ([evvisual.com](http://www.evvisual.com/)). 2017 version improved by Morgan McGuire, Guedis Cardenas and Michael Mara at Williams College and Nicholas Hull at NVIDIA, with permission from Mr. Llaguno. From the [McGuire Computer Graphics Archive](http://casual-effects.com/data), used for educational purposes with attribution.
+
+🎬 **[Full video](media/rtrt/demo.mp4)**
+
+**Next steps (as of December 2026)**
+- **Glossy and mirror reflections:** the path tracer currently samples a diffuse (cosine-weighted) BRDF only, so water and polished surfaces render matte. Next is a microfacet (GGX) specular BRDF.
+- **Stable frames without accumulation:** fix a frame-to-frame brightness flicker that appears when accumulation is turned off.
+- **Dynamic lighting:** a movable sun and sky, to show the renderer under changing light.
+- **Advanced Graphics:** continuing this work in Advanced Graphics next semester.
 
 ---
 
